@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.png" alt="FrameForge: ajuste o Windows para edição, transmissão e jogos, e desfaça com um clique." width="100%"></p>
 
+<p align="center"><img src="assets/banner-motion.gif" alt="Animação: uma caixa de seleção desenha as alças em volta de MEXER e um cursor azul aponta para ela." width="100%"></p>
+
 # FrameForge
 
 **ajuste o Windows para edição, transmissão e jogos, e desfaça com um clique.** Otimizador do Windows 7, 10 e 11 que mede a máquina, simula o plano completo sem alterar nada e desfaz qualquer mudança com um clique. Tudo local.
