@@ -1,71 +1,89 @@
-<p align="center"><img src="assets/banner.png" alt="FrameForge: ajuste o Windows para edição, transmissão e jogos, e desfaça com um clique." width="100%"></p>
+<div align="center">
 
-<p align="center"><img src="assets/banner-motion.gif" alt="Animação: uma caixa de seleção desenha as alças em volta de MEXER e um cursor azul aponta para ela." width="100%"></p>
+<img src="assets/icone.svg" alt="FrameForge" width="96" />
 
 # FrameForge
 
-**ajuste o Windows para edição, transmissão e jogos, e desfaça com um clique.** Otimizador do Windows 7, 10 e 11 que mede a máquina, simula o plano completo sem alterar nada e desfaz qualquer mudança com um clique. Tudo local.
+**Ajuste o Windows para edição, transmissão e jogos, e desfaça qualquer mudança com um clique**
 
-Este repositório é uma **vitrine aberta**: capturas reais da interface e a descrição dos recursos. Não tem código-fonte do app.
+[Conhecer](https://paulocodex.com/frameforge) · [Baixar grátis](https://github.com/Paulothedeveloper/FrameForge-showcase/releases/latest) · [Ver todos os projetos](https://paulocodex.com/projetos) · [Contato](mailto:contato@paulocodex.com)
 
-- Baixar grátis (v3.1.0): <https://github.com/Paulothedeveloper/FrameForge-showcase/releases/latest>
-- Site: <https://paulocodex.com/frameforge>
-- Página: <https://paulothedeveloper.github.io/FrameForge-showcase/>
+<img src="assets/hero-banner.svg" alt="FrameForge — Mede antes de mexer" width="880" />
 
-## Telas
+<br/><br/>
 
-Capturas reais do app, de uma versão anterior (2.10.0, como aparece no canto da tela). Algumas áreas aparecem sem medição porque a captura foi feita sem permissão de administrador.
+<img src="assets/tela.png" alt="Tela inicial do FrameForge com perfil completo da máquina, leitura somente leitura e resumo de segurança" width="880" />
 
-**Perfil da máquina (só leitura)**
+</div>
 
-<img src="assets/capturas/01-perfil-da-maquina.jpg" width="640" alt="FrameForge mostrando o perfil da máquina em modo somente leitura com resumo e hardware">
+O FrameForge mede a sua máquina antes de propor qualquer ajuste, simula o plano completo sem tocar em um único byte do sistema e guarda o estado anterior no histórico local. Se não gostar de alguma mudança, basta desfazer um item ou a execução inteira com um clique. Funciona em qualquer PC com Windows 7, 10 ou 11 (Intel, AMD ou NVIDIA).
 
-**Módulos reversíveis e plano**
+_Telas reais da versão atual (`v3.1.0`). Nenhum dado pessoal ou chave é exposto nesta vitrine._
 
-<img src="assets/capturas/02-modulos.jpg" width="640" alt="FrameForge com pontos de partida, plano de mudanças e módulos com selo Desfaz">
+| | |
+|---|---|
+| **O que é** | Otimizador universal e 100% reversível para Windows 7, 10 e 11 em aplicativo desktop nativo (`.exe`). |
+| **O que faz** | Audita o hardware, aplica 27 módulos reversíveis com simulação e rollback, faz debloat seguro, benchmark de DNS, limpeza de shaders e traz Overlay de FPS. |
+| **Para que serve** | Preparar o computador para edição de vídeo, transmissão ao vivo ou jogos sem scripts cegos e com volta garantida. |
+| **Situação** | Grátis · Download disponível em Releases |
 
-**Desempenho e Overlay de FPS**
+## Funções
 
-<img src="assets/capturas/03-desempenho.jpg" width="640" alt="FrameForge com a tela de desempenho e as opções do Overlay Gamer de FPS">
+- **Mede antes de mexer:** lê processador, placa de vídeo, memória, SSD/HDD, versão do Windows (7, 10 ou 11) e estabilidade de 30 dias em modo somente leitura, pulando automaticamente o que não é seguro para a sua máquina.
+- **27 módulos reversíveis + Perfis JSON:** escolha pontos de partida (*Edição de vídeo*, *Transmissão*, *Jogos*, *Desenvolvimento*, *Privacidade*), simule antes de aplicar, crie **Ponto de Restauração do Windows** em 1 clique e exporte/importe seu perfil em JSON.
+- **Diário com rollback em 1 clique:** toda mudança reversível registra o estado anterior protegido por lista fechada de segurança para desfazer na ordem certa.
+- **Debloat v2 e Hub WinGet:** remova 24 aplicativos UWP seguros (com opção de *Provisioned Packages*) e instale ou atualize 16 ferramentas oficiais pelo WinGet.
+- **Rede, DNS Benchmark, Inicialização, Shaders e Windows Update:** meça o ping real de Cloudflare, Google e Quad9 antes de trocar o DNS, limpe o cache DNS, gerencie a inicialização de forma reversível, limpe 5 caches de shaders (DirectX, NVIDIA, AMD, Steam) e ative o perfil **Só Segurança** do Windows Update.
+- **Overlay Gamer de FPS seguro para anti-cheat:** mede FPS, 1% Low, frametime, CPU, RAM e Ping via ETW do Windows (zero injeção de DLL), com 4 cantos em 1 clique, Click-Through e gravação de benchmark em CSV.
+- **Software padrão do Windows:** executável `.exe` com instalador nativo (`--install` / `--uninstall`), atalho no Menu Iniciar e Área de Trabalho, ícone na bandeja, Modo Admin em 1 clique e 6 idiomas.
 
-**Rede (DNS), início e shaders**
+## Telas reais do aplicativo
 
-<img src="assets/capturas/04-rede-inicio-shaders.jpg" width="640" alt="FrameForge com seletor de DNS, programas de inicialização e limpador de cache de shaders">
+<div align="center">
 
-## Grátis
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/modulos.png" alt="Tela de 27 Módulos Reversíveis com filtros por categoria, simulação e perfis JSON" width="100%"/><br/>
+      <sub><b>27 Módulos Reversíveis</b> · Simulação, categorias e perfis JSON</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/desempenho.png" alt="Tela de Desempenho ao vivo e configuração do Overlay Gamer de FPS" width="100%"/><br/>
+      <sub><b>Desempenho & Overlay FPS</b> · ETW DXGI sem DLL + 4 cantos em 1 clique</sub>
+    </td>
+  </tr>
+</table>
 
-O FrameForge é **gratuito**.
+<img src="assets/rede.png" alt="Tela de Rede, Benchmark de DNS, Inicialização Reversível, Limpador de Shaders e Perfis Windows Update" width="880" />
+<br/>
+<sub><b>Rede, Início, Shaders & Windows Update</b> · Benchmark de DNS, limpeza de shaders e perfil Só Segurança</sub>
 
-1. Instale o [.NET 8 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) e o [Node.js 18+](https://nodejs.org/). O WebView2 Runtime já vem no Windows 11.
-2. Baixe `FrameForge-v3.1.0-win-x64.zip` na aba [Releases](https://github.com/Paulothedeveloper/FrameForge-showcase/releases/latest) e confira o `SHA256SUMS.txt`.
-3. Extraia e execute `FrameForge.exe --install`.
+</div>
 
-Requisito: Windows 7, 10 ou 11, 64 bits.
+## Instalação e Dependências
 
-## Recursos
+1. Instale as dependências oficiais:
+   - **[.NET 8 Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)** (Microsoft)
+   - **[Node.js 18+ LTS](https://nodejs.org/)** (motor local em `127.0.0.1`)
+   - **Microsoft Edge WebView2 Runtime** (já vem instalado no Windows 11)
+2. Baixe **`FrameForge-v3.1.0-win-x64.zip`** na aba **[Releases](https://github.com/Paulothedeveloper/FrameForge-showcase/releases/latest)**.
+3. Extraia e execute **`FrameForge.exe --install`** para instalar como software padrão do Windows (com atalhos no Menu Iniciar, Área de Trabalho e registro em Aplicativos Instalados).
 
-- **Mede antes de mexer:** Lê processador, GPU, memória, disco e estabilidade em modo somente leitura e pula o que não é seguro.
-- **Módulos reversíveis:** Simule o plano, aplique e exporte ou importe seus perfis em JSON. Cada módulo mostra se tem volta.
-- **Diário com rollback:** Toda mudança reversível guarda o estado anterior para desfazer na ordem certa.
-- **Debloat e Apps (WinGet):** Remova apps seguros e instale ou atualize ferramentas oficiais pelo WinGet.
-- **Rede, DNS e shaders:** Troque o DNS em um clique, gerencie a inicialização e limpe caches de shaders.
-- **Overlay de FPS:** FPS, 1% Low e frametime via ETW do Windows, sem injeção de DLL, com benchmark em CSV.
+**Requisitos:** Windows 7, 10 ou 11 de 64 bits (qualquer desktop ou notebook).
 
-## Privacidade
+## Dúvidas
 
-Tudo roda localmente em `127.0.0.1`. Nenhum dado da máquina é enviado e o histórico fica só no seu computador.
+**O FrameForge envia algum dado do meu computador?**  
+Não. Tudo roda localmente em `127.0.0.1` com trava de origem e cabeçalho próprio. Nenhum dado sai da máquina.
 
-## Sobre as imagens
+**Se eu não gostar de uma mudança, consigo voltar atrás?**  
+Sim. Todo módulo marcado com o selo **DESFAZ** grava o estado anterior no histórico local e pode ser revertido com um clique.
 
-- Capturas reais do app (versão 2.10.0 visível no canto da tela).
-- Identidade visual da vitrine: PauloCodex. A fonte Alça e o logo pertencem ao kit da marca PauloCodex (uso só nesta vitrine); a fonte Onest é OFL (`docs/fonts/OFL.txt`).
+**É gratuito?**  
+Sim, 100% gratuito.
 
----
+## Contato
 
-## English
+contato@paulocodex.com
 
-**FrameForge** is a free Windows 7/10/11 optimizer that measures your machine first, simulates the full plan without touching the system and lets you undo any change with one click. Everything runs locally. Version 3.1.0, requires the .NET 8 Desktop Runtime and Node.js 18+.
-
-- Free. Closed-source: this public repo is only the showcase and the Releases tab.
-- Page: <https://paulothedeveloper.github.io/FrameForge-showcase/>
-- Contact: contato@paulocodex.com
+Esta é a página de apresentação. Veja os outros projetos em [paulocodex.com/projetos](https://paulocodex.com/projetos).
